@@ -7,6 +7,10 @@
 
 # wSheep
 
+
+<img width="624" height="387" alt="image" src="https://github.com/user-attachments/assets/f48fc48f-48de-4b41-bcf5-ef121652c0ed" />
+
+
 This contains a port of **eSheep** to KWin wayland.
 
 ## Implementation notes
